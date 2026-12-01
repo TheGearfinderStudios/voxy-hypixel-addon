@@ -22,6 +22,17 @@ public class MixinVoxyRenderSystem {
 
     @Redirect(
         method = "<init>",
+        at = @At(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL30C;glFinish()V"),
+        require = 0
+    )
+    private void voxy$redirectGlFinish30() {
+        if (!AddonConfig.isFastReloads()) {
+            org.lwjgl.opengl.GL30C.glFinish();
+        }
+    }
+
+    @Redirect(
+        method = "<init>",
         at = @At(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL11C;glFinish()V"),
         require = 0
     )

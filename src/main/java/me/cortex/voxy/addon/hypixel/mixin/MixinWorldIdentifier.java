@@ -77,7 +77,7 @@ public abstract class MixinWorldIdentifier implements IPerAreaWorldIdentifier {
         }
     }
 
-    @Shadow private static long mixStafford13(long v) { return 0; }
+    @Shadow public static long mixStafford13(long v) { return 0; }
     @Shadow private static long registryKeyHashCode(ResourceKey<?> v) { return 0; }
 
     @Unique
