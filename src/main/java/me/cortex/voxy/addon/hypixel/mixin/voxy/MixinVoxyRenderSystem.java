@@ -1,4 +1,4 @@
-package me.cortex.voxy.addon.hypixel.mixin;
+package me.cortex.voxy.addon.hypixel.mixin.voxy;
 
 import me.cortex.voxy.client.core.VoxyRenderSystem;
 import me.cortex.voxy.addon.hypixel.AddonConfig;
@@ -17,6 +17,17 @@ public class MixinVoxyRenderSystem {
     private void voxy$redirectGc() {
         if (!AddonConfig.isFastReloads()) {
             System.gc();
+        }
+    }
+
+    @Redirect(
+        method = "<init>",
+        at = @At(value = "INVOKE", target = "Lorg/lwjgl/opengl/GL30C;glFinish()V"),
+        require = 0
+    )
+    private void voxy$redirectGlFinish30() {
+        if (!AddonConfig.isFastReloads()) {
+            org.lwjgl.opengl.GL30C.glFinish();
         }
     }
 
