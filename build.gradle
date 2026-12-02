@@ -8,7 +8,7 @@ defaultTasks 'build'
 
 // --- VOXY DEPENDENCY RESOLVER & VERSION CONFIG ---
 // Agents/Contributors: Update TARGET_VOXY_VERSION when bumping Voxy dependency version.
-def TARGET_VOXY_VERSION = "0.2.18"
+def TARGET_VOXY_VERSION = "0.2.20"
 def voxyVersionSuffix = TARGET_VOXY_VERSION.substring(TARGET_VOXY_VERSION.lastIndexOf('.') + 1)
 
 version = "${project.mod_version}+mc${project.minecraft_version}-voxy${voxyVersionSuffix}"
