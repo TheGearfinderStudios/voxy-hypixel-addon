@@ -111,9 +111,8 @@ public class AddonConfig {
             
             areaMappings.put("SKYBLOCK_crimson_isle", new AreaMapping("SKYBLOCK_hub", "OVERWORLD")); // crimson
             areaMappings.put("SKYBLOCK_mining_1", new AreaMapping("SKYBLOCK_hub")); // gold mine
+            areaMappings.put("SKYBLOCK_mining_2", new AreaMapping("SKYBLOCK_hub")); // deep caverns
             areaMappings.put("SKYBLOCK_farming_1", new AreaMapping("SKYBLOCK_hub")); // barn
-            
-            //areaMappings.put("SKYBLOCK_mining_2", new AreaMapping("SKYBLOCK_hub")); // CAN'T MERGE, Hypixel made it not fit the main hub
         }
     }
 
